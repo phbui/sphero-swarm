@@ -1,0 +1,5 @@
+kind = "project"
+status = "finished"
+paper = "docs/sphero-swarm-navigation.pdf"
+under_review = false
+exempt = []

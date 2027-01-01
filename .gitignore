@@ -1,1 +1,16 @@
-Lib*
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# Editors and systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

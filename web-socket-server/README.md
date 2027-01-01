@@ -35,8 +35,8 @@ The WebSocket Server is a critical component of the Sphero microservice ecosyste
 
 ## Dependencies
 
-- Node.js
-- `ws` (WebSocket library)
+- Node.js 18 or newer
+- `ws` (WebSocket library), installed with `npm ci`
 
 ## Code Overview
 

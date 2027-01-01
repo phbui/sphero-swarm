@@ -35,7 +35,7 @@ This Controller Server integrates several components:
 
 ## Dependencies
 
-- Python 3.8+
+- Python 3.10 or newer
 - `numpy`
 - `websockets`
 - `spherov2`

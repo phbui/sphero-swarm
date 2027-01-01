@@ -1,0 +1,35 @@
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        server: [brain-server, controller-server]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r ${{ matrix.server }}/requirements.txt
+      - run: python -m py_compile mask_finder.py ${{ matrix.server }}/*.py
+  node:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web-socket-server
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - run: npm ci
+      - run: node --check server.js

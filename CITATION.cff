@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the navigation paper."
+title: "Sphero Swarm"
+type: software
+version: 1.0.0
+date-released: 2026-12-31
+repository-code: "https://github.com/phbui/sphero-swarm"
+abstract: "Drives several Sphero Bolt robots to a goal past obstacles, using one overhead camera."
+keywords:
+  - sphero
+  - swarm robotics
+  - monte carlo localization
+  - probabilistic roadmap
+  - computer vision
+authors:
+  - given-names: Philip
+    family-names: Bui
+    email: phi.bui@nyu.edu
+  - given-names: Joey
+    family-names: Grossman
+preferred-citation:
+  type: unpublished
+  title: "Computer Vision-Guided Sphero Swarm Navigation via Probabilistic Localization, Planning, and Feedback-Based Movement"
+  year: 2024
+  month: 12
+  url: "https://github.com/phbui/sphero-swarm/blob/main/docs/sphero-swarm-navigation.pdf"
+  notes: "Course paper, Tufts University"
+  authors:
+    - given-names: Philip
+      family-names: Bui
+references:
+  - type: unpublished
+    title: "Robot System Investigations: Manual vs Autonomous Controls"
+    year: 2024
+    month: 12
+    notes: "Course paper, Tufts University"
+    authors:
+      - given-names: Philip
+        family-names: Bui
+      - given-names: Ju-Hung
+        family-names: Chen
+      - given-names: Joey
+        family-names: Grossman
+      - given-names: Saurya
+        family-names: Koka

@@ -1,8 +1,8 @@
 @echo off
-echo Starting Python servers with virtual environments...
+echo Starting the color mask tool and the controller server...
 
-:: Change directory to the Python server folder, activate venv, and run receiver.py
-start cmd /k "python mask_finder.py"
+:: Activate the brain server environment and run mask_finder.py
+start cmd /k "cd /d %~dp0 && brain-server\venv\Scripts\activate && python mask_finder.py"
 
 :: Change directory to the Python server folder, activate venv, and run receiver.py
 start cmd /k "cd /d %~dp0controller-server && venv\Scripts\activate && python receiver.py"
